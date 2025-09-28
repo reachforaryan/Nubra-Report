@@ -1,4 +1,4 @@
-export type Section = 'summary' | 'market' | 'audience' | 'competition' | 'tech' | 'roadmap' | 'gtm';
+export type Section = 'summary' | 'market' | 'audience' | 'competition' | 'tech' | 'roadmap' | 'gtm' | 'cited';
 
 export interface NavItem {
   id: Section;

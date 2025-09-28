@@ -8,6 +8,7 @@ import { CompetitiveAnalysis } from './components/sections/CompetitiveAnalysis';
 import { TechFrontier } from './components/sections/TechFrontier';
 import { StrategicRoadmap } from './components/sections/StrategicRoadmap';
 import { GTMStrategy } from './components/sections/GTMStrategy';
+import { WorksCited } from './components/sections/WorksCited';
 import type { Section } from './types';
 import { SECTIONS } from './constants';
 
@@ -40,6 +41,7 @@ const App: React.FC = () => {
           <div ref={sectionRefs.current['tech']}><TechFrontier /></div>
           <div ref={sectionRefs.current['roadmap']}><StrategicRoadmap /></div>
           <div ref={sectionRefs.current['gtm']}><GTMStrategy /></div>
+          <div ref={sectionRefs.current['cited']}><WorksCited /></div>
         </main>
       </div>
     </div>
